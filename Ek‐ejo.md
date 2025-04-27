@@ -14,4 +14,4 @@ Manifesto:
 
 5.   Je internacia nivelo Esperanto estas fonetike, strukture klara kaj tial ĝia enkonduko en interfaco de Iinformatika Komprenilo (eldirita Iko), helpos efikan, egalrajtan, kunlaboron. Tiaj strukturoj efikigas analizajn procezojn, ŝparas ernergion kaj komputil-tempon same por uzantoj, kaj inĝenerioj, kiuj ne bezonos penigan lernadon de fremda lingvo.     
 
-vidu apartajn paĝojn por konlabori science terminaron pri IKo  ni rimarku  tuj ke  -IK povas kandidati kiel sufikso :-)
+vidu apartajn paĝojn por kunlabori science terminaron pri IKo  ni rimarku  tuj ke  -IK povas kandidati kiel sufikso :-)
