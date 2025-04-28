@@ -3,7 +3,7 @@
 |------------------      |--------------------                   |--------------------            |---------------
 | AI                     | [Informatika Komprenilo](https://github.com/decxjo/IK-deepseek-esperanto-/wiki/Informatika-Komprenilo)               | IKO                           | ĝenerala termino de la kampo  
 | LLM                    |[vort-vica analiza IKO](https://github.com/decxjo/IK-deepseek-esperanto-/wiki/vort%E2%80%90vica-analiza-informatika-komprenilo)               | VIKO                           | Modelo por analizi tekstvicojn 
-|chat bot                | [diskut-ej-ik-o](https://github.com/decxjo/IK-deepseek-esperanto-/wiki/diskut-ej-ik-o)                     | EJIKO                          | interfaco por diskuti kun IKO [ekz](https://www.deepseek.com/)
+|chat bot                | [diskut-ej-ik-o](https://github.com/decxjo/IK-deepseek-esperanto-/wiki/diskut%E2%80%90ej%E2%80%90ik%E2%80%90o)                     | EJIKO                          | interfaco por diskuti kun IKO [ekz](https://www.deepseek.com/)
 |fine tuning supervisor  | homa ekzempla ĝustigo           | HEĜO                              | historie una klopodo plibonigi rezultojn de IK
 |model instruct          |ŝablona analizo de demandoj            | ŜADO                             |plia efiko en interago kun IKO
 |fine tuning by preference | homa avantaĝa konfirmo              | HAKO                             | plia ŝtupo en progreso per agnosko de homa prefero inter pluraj respondoj de IKO
