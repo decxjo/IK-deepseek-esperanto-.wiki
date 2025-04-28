@@ -1,4 +1,4 @@
-Ĝenerala vorto por nomi interfacon kun IKO.
+Ĝenerala vorto por nomi interfacon kun IKO. ->  diskut-ik-ejo
 
 Tia infaco povas proponi diversajn akcetejojn, ĉu por teksto, ĉu por voĉo, ĉu por bildo sed  ne ankoraŭ por skemo *.
 Tiel uzanto povas demandi eĉ peti per tajpado, per voĉo, proponi analizon de bildo kaj foto  sed ĝis nun en jaro 2025 ne povas diskuti pri teknika skemo *. 
