@@ -1,7 +1,7 @@
 ## 📚 Terminaro  
 | Angla termino          | Propono (EO)                          | Akronimo                       | Priskribo            
 |------------------      |--------------------                   |--------------------            |---------------
-| AI                     | Informatika Komprenilo               | IKO                           | ĝenerala termino de la kampo  
+| AI                     | [Informatika Komprenilo](https://github.com/decxjo/IK-deepseek-esperanto-/wiki/Informatika-Komprenilo)               | IKO                           | ĝenerala termino de la kampo  
 | LLM                    |[vort-vica analiza IKO](https://github.com/decxjo/IK-deepseek-esperanto-/wiki/vort%E2%80%90vica-analiza-informatika-komprenilo)               | VIKO                           | Modelo por analizi tekstvicojn 
 |chat bot                | diskut-ej-ik-o                        | EJIKO                          | interfaco por diskuti kun IKO [ekz](https://www.deepseek.com/)
 |fine tuning supervisor  | homa ekzempla ĝustigo           | HEĜO                              | historie una klopodo plibonigi rezultojn de IK
