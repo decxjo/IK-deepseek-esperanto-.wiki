@@ -8,7 +8,7 @@
 |model instruct          |ŝablona analizo de demandoj            | ŜADO                             |plia efiko en interago kun IKO
 |fine tuning by preference | homa avantaĝa konfirmo              | HAKO                             | plia ŝtupo en progreso per agnosko de homa prefero inter pluraj respondoj de IKO
 | lerning                 | lernado                              |                               | ĝenarala termino kiu antropisme difinas fondaĵon de IKO
-|direct preference optimisation     | laŭ-prefer-ekzempl-ara plibonigo   | PEPO                         | konstruo per lernado sub influo de homa gratulo de mem-juĝo ŝablono  
+|direct preference optimisation     | laŭ-prefer-ekzempl-ara plibonigo   | PEPO                         | konstruo de mem-juĝo ŝablono dank lernado sub influo de homa gratulo   
 | fine tuning by reasoning |   rezonada ĝustigo                |  REĜO                        | Kiam vort-vic algoritmo estas submetita al rezonadaj skemoj plene esprimataj
 | Reinforcement Learning with Verifiable Rewards |          |          |
 |group relation policy optimisation |                 |                          |
