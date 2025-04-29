@@ -1,1 +1,1 @@
-ekzemplo
+plia efiko en interago kun IKO dank al skemiĝo de demandoj tiel kreante aŭtomate enkondukan kuntekston por  IKO
