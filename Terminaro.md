@@ -5,7 +5,7 @@
 | LLM                    |[vort-vica analiza IKO](https://github.com/decxjo/IK-deepseek-esperanto-/wiki/vort%E2%80%90vica-analiza-informatika-komprenilo)               | VIKO                           | Modelo por analizi tekstvicojn 
 |chat bot                | [diskut-ik-ej-o](https://github.com/decxjo/IK-deepseek-esperanto-/wiki/diskutikejo)                     | IKEJO                          | interfaco por diskuti kun IKO [ekz](https://www.deepseek.com/)
 |fine tuning supervisor  | [homa ekzempla ĝustigo](    https://github.com/decxjo/IK-deepseek-esperanto-/wiki/homa-ekzempla-%C4%9Dustigo)       | HEĜO                              | historie una klopodo plibonigi rezultojn de IK
-|model instruct          |ŝablona analizo de demandoj            | ŜADO                             |plia efiko en interago kun IKO
+|model instruct          |[ŝablona analizo de demandoj](https://github.com/decxjo/IK-deepseek-esperanto-/wiki/%C5%9Dablona-analizo-de-demandoj)            | ŜADO                             |plia efiko en interago kun IKO
 |fine tuning by preference | homa avantaĝa konfirmo              | HAKO                             | plia ŝtupo en progreso per agnosko de homa prefero inter pluraj respondoj de IKO
 | lerning                 | lernado                              |                               | ĝenarala termino kiu antropisme difinas fondaĵon de IKO
 |direct preference optimisation     | laŭ-prefer-ekzempl-ara plibonigo   | PEPO                         | konstruo de mem-juĝo ŝablono dank lernado sub influo de homa gratulo   
