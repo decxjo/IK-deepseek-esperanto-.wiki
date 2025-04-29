@@ -1,1 +1,2 @@
-ekzemplo
+una klopodo plibonigi rezultojn de IKo
+
