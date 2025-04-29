@@ -1,0 +1,1 @@
+Ĝenerala funda fazo de Informatika Komprenilo    IKo
