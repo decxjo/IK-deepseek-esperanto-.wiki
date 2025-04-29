@@ -11,4 +11,4 @@
 |direct preference optimisation     | laŭ-prefer-ekzempl-ara plibonigo   | PEPO                         | konstruo de mem-juĝo ŝablono dank lernado sub influo de homa gratulo   
 | fine tuning by reasoning |   rezonada ĝustigo                |  REĜO                        | Kiam vort-vic algoritmo estas submetita al rezonadaj skemoj plene esprimataj
 | Reinforcement Learning with Verifiable Rewards |  gratuliĝo dank sciencaj rezultoj (gratulo en vero)  | GEVO         | celo estas objektiva atendita rezulto do multe pli ol prefero. potenco de tiu lernado proporcias kun nombro de objektivaj rezultoj konitaj de scienco 
-|group relation policy optimisation |  mem spertiĝo en rezonado | SER | plibonigo de rezonad-branĉaro per komparo de rezultoj pri sama demando                           |
+|group relation policy optimisation |  [mem spertiĝo en rezonado]( https://github.com/decxjo/IK-deepseek-esperanto-/wiki/Sperti%C4%9Do-en-rezonado)| SER | plibonigo de rezonad-branĉaro per komparo de rezultoj pri sama demando                           |
