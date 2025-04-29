@@ -1,15 +1,17 @@
 GRUPO-RILATA POLITIKO DE MEM-SPERTIĜA REZONADO (SER)
 
     KIO?
-    Tekniko kie IK krevas plurajn pensvojojn, komparas ilin, kaj elektas plej bonan kombinaĵon.
+    Tekniko kie IKo sekvas plurajn pensvojojn, rezon-branĉarojn, komparas ilin, kaj elektas plej bonan kombinaĵon.
+    DeepSeek  eltrovis metodon por uzi ĝin en unuaj fazoj de disvolviĝo de ĝia IKo. Jen parta klarigo de ĝia lerteco kaj ŝparemo de 
+    maŝina tempo
 
     KIEL?
 
-    Generu 3-5 malsamajn respondojn ("branĉaroj")
+    Generu 3-5 malsamajn respondojn per diversaj  pens-vojoj "rezon-branĉaroj")
 
-    Trovu akordiĝojn/kontraŭdirojn
+    Trovu akordiĝojn/kontraŭdirojn rilate atendita objektiva rezulto, kiel sukceso malsukceso en ludo 
 
-    Forĵetu erarojn, kombinu plej bonajn partojn
+    Forĵetu misvojigajn rezon-branĉarojn, kombinu plej bonajn vojojn
 
     ĈINA RADIKO
     群体关系 (qúntǐ guānxì) = "grupo-korpa interligo" → montras grupan decidadon
@@ -27,7 +29,7 @@ GRUPO-RILATA POLITIKO DE MEM-SPERTIĜA REZONADO (SER)
 
     POR MEMORI
 
-    SER celas pli bonan rezulton per grupa komparo
+    SER celas plibonigi komprenilon per grupa komparo de diversaj rezon-branĉaroj
 
     Ĉinaj terminoj ofte donas pretajn bildojn
 
