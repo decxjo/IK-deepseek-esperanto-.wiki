@@ -1,1 +1,1 @@
-ekzemplo
+Kiam vort-vic algoritmo estas submetita al rezonadaj skemoj plene esprimataj
