@@ -7,7 +7,7 @@
 |fine tuning supervisor  | [homa ekzempla ĝustigo](    https://github.com/decxjo/IK-deepseek-esperanto-/wiki/homa-ekzempla-%C4%9Dustigo)       | HEĜO                              | historie una klopodo plibonigi rezultojn de IK
 |model instruct          |[ŝablona analizo de demandoj](https://github.com/decxjo/IK-deepseek-esperanto-/wiki/%C5%9Dablona-analizo-de-demandoj)            | ŜADO                             |plia efiko en interago kun IKO
 |fine tuning by preference | [homa avantaĝa konfirmo](   https://github.com/decxjo/IK-deepseek-esperanto-/wiki/homa-avanta%C4%9Da-konfirmo)           | HAKO                             | plia ŝtupo en progreso per agnosko de homa prefero inter pluraj respondoj de IKO
-| lerning                 | lernado                              |                               | ĝenarala termino kiu antropisme difinas fondaĵon de IKO
+| lerning                 | [lernado](https://github.com/decxjo/IK-deepseek-esperanto-/wiki/lernado)                              |                               | ĝenarala termino kiu antropisme difinas fondaĵon de IKO
 |direct preference optimisation     | laŭ-prefer-ekzempl-ara plibonigo   | PEPO                         | konstruo de mem-juĝo ŝablono dank lernado sub influo de homa gratulo   
 | fine tuning by reasoning |   rezonada ĝustigo                |  REĜO                        | Kiam vort-vic algoritmo estas submetita al rezonadaj skemoj plene esprimataj
 | Reinforcement Learning with Verifiable Rewards |  gratuliĝo dank sciencaj rezultoj (gratulo en vero)  | GEVO         | celo estas objektiva atendita rezulto do multe pli ol prefero. potenco de tiu lernado proporcias kun nombro de objektivaj rezultoj konitaj de scienco 
