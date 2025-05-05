@@ -1,1 +1,2 @@
 ekzemplo
+referencas strukturon de neŭrona IKa reto, neŭronIKa reto. Tiel ke sinsekve pluraj tavoloj de tiaj IKaj neŭronoj transdonas donitaĵoj enirantajn al sekvanta tavolo post traktado laŭ flekseblaj parametroj
