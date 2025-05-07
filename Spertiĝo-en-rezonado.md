@@ -1,7 +1,7 @@
 GRUPO-RILATA POLITIKO DE MEM-SPERTIĜA REZONADO (SER)
 
     KIO?
-    Tekniko kie IKo sekvas plurajn pensvojojn, rezon-branĉarojn, komparas ilin, kaj elektas plej bonan kombinaĵon.
+    Tekniko kie AKo sekvas plurajn pensvojojn, rezon-branĉarojn, komparas ilin, kaj elektas plej bonan kombinaĵon.
     DeepSeek  eltrovis metodon por uzi ĝin en unuaj fazoj de disvolviĝo de ĝia IKo. Jen parta klarigo de ĝia lerteco kaj ŝparemo de 
     maŝina tempo
 
@@ -17,7 +17,7 @@ GRUPO-RILATA POLITIKO DE MEM-SPERTIĜA REZONADO (SER)
     群体关系 (qúntǐ guānxì) = "grupo-korpa interligo" → montras grupan decidadon
 
     EKZEMPLO
-    Demando: "Kial uzi Esperanton por IK?"
+    Demando: "Kial uzi Esperanton por AK?"
 
     Branĉo1: Facila gramatiko
 
