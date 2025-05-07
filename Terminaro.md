@@ -15,5 +15,5 @@
 |group relation policy optimisation| |  |  [mem spertiĝo en rezonado]( https://github.com/decxjo/AK-deepseek-esperanto-/wiki/Sperti%C4%9Do-en-rezonado)| SERO | plibonigo de rezonad-branĉaro per komparo de rezultoj pri sama demando 
 |deep lerning  |  |   | [plurtavola informatAKa lernado](https://github.com/decxjo/AK-deepseek-esperanto-/wiki/plurtavola-informatAKa-lernado)| PILO|referencas strukturon de neŭrona AKa reto, neŭronAKa reto. Tiel ke sinsekve pluraj tavoloj de tiaj AKaj neŭronoj transdonas donitaĵoj enirantajn al sekvanta tavolo post traktado laŭ flekseblaj parametroj
 |tranformer | 变压器 (biànyāqì)| 变 (ŝanĝi) + 压 (premo) + 器 (ilo) |Formo-Ŝanĝilo| | Modelo por analizi rilatojn en tekstoj per atent-meĥanismo 
- | backpropagation|反向传播 (fǎnxiàng chuánbō)|反 (inversa) + 传播 (disvastigo)| Erar-Returno|  | Meĥanismo por ĝustigi analizajn parametrojn per inversaj erar-signaloj
+ | backpropagation|反向传播 (fǎnxiàng chuánbō)|反 (inversa) + 传播 (disvastigo)| Erar-retroĝustigo|  | Meĥanismo por ĝustigi analizajn parametrojn per inversaj erar-signaloj
 
