@@ -1,1 +1,0 @@
-plia ŝtupo en progreso per agnosko de homa prefero inter pluraj respondoj de IKO
