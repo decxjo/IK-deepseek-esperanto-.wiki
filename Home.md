@@ -1,1 +1,1 @@
-Welcome to the IK-deepseek-esperanto- wiki!
+Bonvenon en tiu  AK-deepseek-esperanto- wiki!
