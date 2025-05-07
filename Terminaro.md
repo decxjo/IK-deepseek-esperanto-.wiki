@@ -4,7 +4,7 @@
 | Tokenization      | 分词 (fēncī)   | 分 (dividi) + 词 (vorto) | Vort-Ero-igo|  | Divido en teksterojn |
 | AI       | |              | [Analiza Komprenilo](https://github.com/decxjo/AK-deepseek-esperanto-/wiki/Analiza-Komprenilo)               | AKO      | |                     | ĝenerala termino de la kampo | 
 | LLM    |  |                |[vort-vica analiza AKO](https://github.com/decxjo/AK-deepseek-esperanto-/wiki/vort%E2%80%90vica-analiza-informatika-komprenilo)               | VAKO                           | Modelo por analizi tekstvicojn 
-|chat bot  | |              | [diskut-ik-ej-o](https://github.com/decxjo/AK-deepseek-esperanto-/wiki/diskutikejo)                     | AKEJO                          | interfaco por diskuti kun AKO [ekz](https://www.deepseek.com/)
+|chat bot  | |              | [diskut-ik-ej-o](https://github.com/decxjo/AK-deepseek-esperanto-/wiki/diskutakejo)                     | AKEJO                          | interfaco por diskuti kun AKO [ekz](https://www.deepseek.com/)
 |fine tuning supervisor | | | [homa ekzempla ĝustigo](    https://github.com/decxjo/AK-deepseek-esperanto-/wiki/homa-ekzempla-%C4%9Dustigo)       | HEĜO                              | historie unua klopodo plibonigi rezultojn de AK
 |model instruct  | |        |[ŝablona analizo de demandoj](https://github.com/decxjo/AK-deepseek-esperanto-/wiki/%C5%9Dablona-analizo-de-demandoj)            | ŜADO                             |plia efiko en interago kun AKO
 |fine tuning by preference| | | [prefera analiza konfirmo](   https://github.com/decxjo/AK-deepseek-esperanto-/wiki/homa-avanta%C4%9Da-konfirmo)           | PAKO                             | plia ŝtupo en progreso per agnosko de homa prefero inter pluraj respondoj de AKO
