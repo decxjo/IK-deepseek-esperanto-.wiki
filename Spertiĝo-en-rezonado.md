@@ -1,8 +1,7 @@
-GRUPO-RILATA POLITIKO DE MEM-SPERTIĜA REZONADO (SER)
-
+GRUPO-RILATA POLITIKO DE MEM-SPERTIĜA REZONADO (SER) SPERTIĜO EN REZONADO
     KIO?
     Tekniko kie AKo sekvas plurajn pensvojojn, rezon-branĉarojn, komparas ilin, kaj elektas plej bonan kombinaĵon.
-    DeepSeek  eltrovis metodon por uzi ĝin en unuaj fazoj de disvolviĝo de ĝia IKo. Jen parta klarigo de ĝia lerteco kaj ŝparemo de 
+    DeepSeek  eltrovis metodon por uzi ĝin en unuaj fazoj de disvolviĝo de ĝia AKo. Jen parta klarigo de ĝia lerteco kaj ŝparemo de 
     maŝina tempo
 
     KIEL?
