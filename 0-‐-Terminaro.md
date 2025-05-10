@@ -9,8 +9,8 @@
 | [7](7) | Fine tuning by preference | 偏好微调 (piānhào wēitiáo) | 偏好 (prefero) + 微调 (ĝustigi) | Prefera Analiza Konfirmo | PAKO | Plia ŝtupo en progreso per agnosko de homa prefero |
 | [8](8) | Learning | 学习 (xuéxí) | 学 (lerni) + 习 (praktiki) | Lernado | | Ĝenerala termino por la fundamento de AK |
 | [9](9) | Direct preference optimisation | 直接偏好优化 (zhíjiē piānhào yōuhuà) | 直接 (rekta) + 偏好 (prefero) + 优化 (optimumigo) | Laŭ-Prefer-Ekzempl-Ara Plibonigo | PEPO | Konstruo de mem-juĝo ŝablono danke al homa gratulo |
-| [10](10) | Fine tuning by reasoning | 推理微调 (tuīlǐ wēitiáo) | 推理 (rezoni) + 微调 (ĝustigi) | Rezonada Ĝustigo | REĜO | Ĝustigo submetita al rezonadaj skemoj |
-| [11](11) | Reinforcement Learning with Verifiable Rewards | 可验证奖励强化学习 (kě yànzhèng jiǎnglì qiánghuà xuéxí) | 可验证 (verigebla) + 奖励 (gratulo) + 强化 (fortigi) + 学习 (lernado) | Gratuliĝo Dank Sciencaj Rezultoj | GEVO | Celo estas objektiva rezulto (pli ol prefero) |
+| [10](10) | Fine tuning by reasoning | 推理微调 (tuīlǐ wēitiáo) | 推理 (rezoni) + 微调 (ĝustigi) | Rezonado en Ĝustigo | REĜO | Ĝustigo submetita al rezonadaj skemoj |
+| [11](11) | Reinforcement Learning with Verifiable Rewards | 可验证奖励强化学习 (kě yànzhèng jiǎnglì qiánghuà xuéxí) | 可验证 (verigebla) + 奖励 (gratulo) + 强化 (fortigi) + 学习 (lernado) | Gratuliĝo Dank Sciencaj Rezultoj, en Vero | GEVO | Celo estas objektiva rezulto (pli ol prefero) |
 | [12](12) | Group relation policy optimisation | 群体关系策略优化 (qúntǐ guānxì cèlüè yōuhuà) | 群体 (grupo) + 关系 (rilato) + 策略 (strategio) + 优化 (optimumigo) | Mem-Spertiĝo en Rezonado | SERO | Plibonigo de rezonad-branĉaro per komparo |
 | [13](13) | Deep learning | 深度学习 (shēndù xuéxí) | 深度 (profunda) + 学习 (lernado) | Plurtavola AKa Lernado | PALO | Strukturo de neŭrona reto kun sinsekvaj tavoloj |
 | [14](14) | Transformer | 变压器 (biànyāqì) | 变 (ŝanĝi) + 压 (premo) + 器 (ilo) | Formo-Ŝanĝilo | | Modelo por analizi rilatojn en tekstoj |
