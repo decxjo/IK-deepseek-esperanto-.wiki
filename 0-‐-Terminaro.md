@@ -2,7 +2,7 @@
 |------------------------|-----------------------------------|------------------------|--------------------------------------|-------------------------------------|----------|---------------------------------------------------------------------------|
 | [1](1) | Tokenization | 分词 (fēncī) | 分 (dividi) + 词 (vorto) | Vort-Ero-igo | | Divido en teksterojn |
 | [2](2) | AI | 人工智能 (réngōng zhìnéng) | 人工 (artefarita) + 智能 (intelekto) | Analiza Komprenilo | AKO | Ĝenerala termino de la kampo |
-| [3](3) | LLM | 大语言模型 (dà yǔyán móxíng) | 大 (granda) + 语言 (lingvo) + 模型 (modelo) | Vort-Vica Analiza AKO | VAKO | Modelo por analizi tekstvicojn |
+| [3](3) | LLM | 大语言模型 (dà yǔyán móxíng) | 大 (granda) + 语言 (lingvo) + 模型 (modelo) | Vort-Vica AKO | VAKO | Modelo por analizi tekstvicojn |
 | [4](4) | Chat bot | 聊天机器人 (liáotiān jīqìrén) | 聊天 (babili) + 机器 (maŝino) + 人 (ulo) | Diskut-AK-ej-o | AKEJO | Interfaco por diskuti kun AKO |
 | [5](5) | Fine tuning supervisor | 微调监督 (wēitiáo jiāndū) | 微 (malgranda) + 调 (ĝustigi) + 监督 (supervidi) | Homa Ekzempla Ĝustigo | HEĜO | Historie unua klopodo plibonigi rezultojn de AK |
 | [6](6) | Model instruct | 模型指令 (móxíng zhǐlìng) | 模型 (modelo) + 指令 (instrukcio) | Ŝablona Analizo de Demandoj | ŜADO | Plia efiko en interago kun AKO |
