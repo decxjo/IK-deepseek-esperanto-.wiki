@@ -21,7 +21,7 @@
 | [19](19) | Layer Normalization | 层标准化 (céng biāozhǔnhuà) | 层 (tavolo) + 标准 (normo) | Tavola Normigo | | Stabiligas lernprocezon |
 | [20](20) | Loss Function | 损失函数 (sǔnshī hánshù) | 损失 (perdo) + 函数 (funkcio) | Perdo-Funkcio | | Kalkulas erarogradon |
 | [21](21) | Gradient Descent | 梯度下降 (tīdù xiàjiàng) | 梯度 (gradiento) + 下降 (malsupreniri) | Gradiento-Malsupreniro | | Optimumiga algoritmo |
-| [22](22) | Activation Function | 激活函数 (jīhuó hánshù) | 激活 (aktivigi) + 函数 (funkcio) | Aktiviga Funkcio | | Decidas neŭran eligon |
+| [22](22) | Activation Function | 激活函数 (jīhuó hánshù) | 激活 (aktivigi) + 函数 (funkcio) | Aktiviga Funkcio | | Decidas neŭran ekigon |
 | [23](23) | Batch Normalization | 批量归一化 (pīliàng guīyīhuà) | 批量 (amase) + 归一 (unuecigi) | Amasa Normigo | | Rapidigas trejnadon |
 | [24](24) | Dropout | 丢弃 (diūqì) | 丢 (forĵeti) + 弃 (forlasi) | Forĵet-Metodo | | Preventas troadaptiĝon |
 | [25](25) | Learning Rate | 学习率 (xuéxí lǜ) | 学习 (lerni) + 率 (procento) | Lern-Rapido | | Kontrolas paŝgrandon de optimumigo |
